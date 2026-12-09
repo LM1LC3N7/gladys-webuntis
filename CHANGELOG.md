@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.5] - 2026-12-09
+
 ### Changed
 
 - Cover: the official logo of Untis (with its trademark notice)
@@ -60,7 +62,8 @@ the notes of the version's GitHub Release.
   memory of the announced changes keeps salted hashes and dates only, written
   before the events leave. Never two sessions open on the school's server.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-webuntis/compare/v0.1.4...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-webuntis/compare/v0.1.5...HEAD
+[0.1.5]: https://github.com/LM1LC3N7/gladys-webuntis/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/LM1LC3N7/gladys-webuntis/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-webuntis/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-webuntis/compare/v0.1.1...v0.1.2
