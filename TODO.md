@@ -99,6 +99,7 @@ to date at the end of every milestone.
   the next readings go on.
 - No German texts yet: the manifest and runtime texts are English and French,
   like the other modules.
+- Official logo (rule of Louis 2026-12-05): permitted. Logo = "Untis Logo - Aubergine (SVG)" of the media kit of https://www.untis.com/mediakit (linked from the press page of untis.at), unmodified; the kit invites using the logos and asks only not to modify them nor to confuse. Owner read: Untis GmbH (footer and impressum).
 
 ## Ideas
 

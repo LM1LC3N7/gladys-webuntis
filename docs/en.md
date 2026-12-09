@@ -1,9 +1,11 @@
 # WebUntis
 
-Unofficial connector, not affiliated with Untis GmbH. It reads a **WebUntis**
+This unofficial connector reads a **WebUntis**
 school timetable, read only, and brings it to Gladys: a dashboard widget, scene
 triggers when a lesson is cancelled or changed and when the school day starts,
 and a scene action to read a school day.
+
+WebUntis, Untis and the Untis logo are trademarks of Untis GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by Untis GmbH.
 
 **Never tested with a real account**: it was built from the WebUntis JSON-RPC
 interface as the open-source library python-webuntis uses it. Please report

@@ -3,8 +3,8 @@
 [Gladys Assistant](https://gladysassistant.com) external integration for
 **WebUntis** school timetables: the lessons of the day on the dashboard, scene
 triggers "lesson cancelled", "lesson changed" and "school day starts", and a
-scene action "read a school day". Read only. **Unofficial, not affiliated with
-Untis GmbH. Never tested with a real account.**
+scene action "read a school day". Read only. **Unofficial. Never tested with a real
+account.**
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 
@@ -69,5 +69,4 @@ multi-arch image to GHCR and publishes the GitHub Release.
 ## License
 
 Apache-2.0 (see `LICENSE`). Contains logic ported from python-webuntis,
-BSD-3-Clause (see `THIRD_PARTY_NOTICES.md`). WebUntis and Untis are trademarks
-of Untis GmbH.
+BSD-3-Clause (see `THIRD_PARTY_NOTICES.md`). WebUntis, Untis and the Untis logo are trademarks of Untis GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by Untis GmbH.

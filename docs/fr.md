@@ -1,10 +1,12 @@
 # WebUntis
 
-Connecteur non officiel, sans lien avec Untis GmbH. Il lit un emploi du temps
+Ce connecteur non officiel lit un emploi du temps
 scolaire **WebUntis**, en lecture seule, et l'amène dans Gladys : un widget de
 tableau de bord, des déclencheurs de scène quand un cours est annulé ou
 modifié et au début des cours, et une action de scène pour lire une journée
 d'école.
+
+WebUntis, Untis et le logo Untis sont des marques d'Untis GmbH. Cette intégration est non officielle, sans lien avec Untis GmbH ni approuvée par Untis GmbH.
 
 **Jamais testé avec un vrai compte** : il a été construit d'après l'interface
 JSON-RPC de WebUntis telle que l'utilise la bibliothèque libre python-webuntis.

@@ -54,5 +54,4 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 The names of the python-webuntis contributors are cited here only to credit
 their work, as the license requires; they do not endorse this integration.
 
-WebUntis and Untis are trademarks of Untis GmbH. This integration is not
-affiliated with Untis GmbH.
+WebUntis, Untis and the Untis logo are trademarks of Untis GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by Untis GmbH.
